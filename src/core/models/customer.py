@@ -1,5 +1,5 @@
 from math import isfinite
-
+from dataclasses import dataclass
 from .time_window import TimeWindow
 
 
