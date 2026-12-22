@@ -45,7 +45,7 @@ class DeliveryInstance:
             if edge.to not in location_ids:
                 raise ValueError("Road ends at an unknown location.")
 
-            edge_pair = (edge.from_id, edge.to)
+            edge_pair = (min(edge.from_id, edge.to), max(edge.from_id, edge.to))
 
             if edge_pair in seen_edges:
                 raise ValueError("Duplicate road edge.")
